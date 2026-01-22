@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>كيفية التفعيل | أرقام وهمية</title>
+
+    <link rel="stylesheet" href="ahmed2.css">
+
+	</head>
+
+
+
+<body>
+
+    <header class="header">
+        <h1 class="h1">دليل التفعيل الاحترافي</h1>
+        <p class="p">خطوات بسيطة للحصول على رقمك وتفعيله في دقائق</p>
+    </header>
+
+    
+	<main class="main">
+       
+    </main>
+
+    <section class="section">
+        <div class="info">
+            <div class="badge">01</div>
+            <h3>تحديد الطلب</h3>
+            <p>من القائمة الجانبية، اختر الدولة التي تفضلها ثم نوع التطبيق المطلوب تفعيله.</p>
+        </div>
+        <div class="info">
+            <div class="badge">02</div>
+            <h3>تأكيد النسخ</h3>
+            <p>بمجرد ظهور الرقم، اضغط على أيقونة النسخ وتوجه فوراً لتطبيقك المفضل.</p>
+        </div>
+        <div class="info">
+            <div class="badge">03</div>
+            <h3>التحقق الفوري</h3>
+            <p>انتظر ثوانٍ معدودة وسوف يظهر كود التحقق في خانة "الرسائل الواردة".</p>
+        </div>
+    </section>
+
+
+</body>
+
+</html>
